@@ -1,4 +1,4 @@
-# Atlas de vulnerabilidade climática e socioambiental: escolas de Maré e Manguinhos
+# Atlas de vulnerabilidade climática e socioambiental: escolas de Maré e Manguinhos (PEAT – Museu da Vida/Fiocruz)
 
 **Autoria:** Caroline Januario (Instituto de Estudos Sociais e Políticos – IESP/UERJ)
 
