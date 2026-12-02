@@ -2,6 +2,10 @@
 
 **Autoria:** Caroline Januario (Instituto de Estudos Sociais e Políticos – IESP/UERJ)
 
+### 🗺️ [Abrir o atlas interativo](https://carolinejanuario.github.io/atlas-mare-manguinhos/)
+
+https://carolinejanuario.github.io/atlas-mare-manguinhos/
+
 Atlas interativo (mapa e painel de análise) sobre a exposição a perigos climáticos e à violência armada e sobre a vulnerabilidade de **7 escolas públicas** e dos territórios em que estão: 4 na Maré e 3 em Manguinhos (Rio de Janeiro). As escolas participam de um projeto de educação ambiental e popularização da ciência.
 
 | Território | Escolas |
