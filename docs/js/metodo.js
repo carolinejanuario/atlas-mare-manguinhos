@@ -62,8 +62,6 @@ window.ATLAS_METODO = `
 <h3>Reprodutibilidade</h3>
 <p class="mini">Todas as etapas são reproduzíveis a partir das fontes públicas listadas abaixo: preparação do Censo por setor, temperatura de superfície, tiroteios, suscetibilidade, indicadores do INEP, chuva e montagem do site, nessa ordem. Os scripts acompanham o repositório do projeto.</p>
 
-<h3>Referência de estilo</h3>
-<p>A visualização e a lógica do calor dialogam com o <a href="https://fredericofilho-iesp.github.io/atlas-desigualdade-termica/rio/?lang=pt" target="_blank" rel="noopener">Atlas Interativo de Desigualdade Térmica</a>, de <b>Frederico A. de Gomes Filho (IESP-UERJ)</b>. Nenhum código ou dado processado desse atlas foi reutilizado: tudo foi refeito a partir das fontes públicas.</p>
 
 <h3>Autoria</h3>
 <p id="autoriaMetodo"></p>

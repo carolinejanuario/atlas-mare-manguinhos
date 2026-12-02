@@ -58,14 +58,6 @@
   "link": "https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2"
  },
  {
-  "id": "atlas_termico",
-  "escala": "referência de método (não usamos os dados dele)",
-  "titulo": "Atlas Interativo de Desigualdade Térmica – Rio de Janeiro",
-  "autor": "Frederico A. de Gomes Filho (IESP-UERJ)",
-  "ano": "s.d. (consultado em 2026)",
-  "link": "https://fredericofilho-iesp.github.io/atlas-desigualdade-termica/rio/?lang=pt"
- },
- {
   "id": "fogo_api",
   "escala": "ponto (ocorrência georreferenciada)",
   "titulo": "Base de dados de tiroteios – API v2",

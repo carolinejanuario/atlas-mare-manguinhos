@@ -50,8 +50,6 @@ IBGE (Censo Demográfico 2022, agregados por setor censitário e malhas) · USGS
 
 A lista completa, com títulos, anos e links, está na aba Método.
 
-**Referência de estilo:** o atlas dialoga com o *Atlas Interativo de Desigualdade Térmica*, de Frederico A. de Gomes Filho (IESP-UERJ). Nenhum código ou dado processado desse trabalho foi reutilizado.
-
 ## Como abrir
 
 O site fica na pasta `docs/`. Abra `docs/index.html` no navegador (é preciso estar conectado à internet para carregar o mapa de fundo) ou acesse a versão publicada no GitHub Pages.

@@ -22,9 +22,6 @@ O que este script faz, em linguagem simples:
 LIMITAÇÕES (vão para o atlas):
 - É temperatura da SUPERFÍCIE (telhado, asfalto, chão), não do ar.
 - O satélite passa por volta das 9h50 (manhã). À tarde o quadro pode ser outro.
-- Mesma lógica do Atlas Interativo de Desigualdade Térmica (Frederico A. de
-  Gomes Filho, IESP-UERJ), refeita a partir das fontes públicas, sem usar os
-  dados processados dele.
 
 Entrada:  dados/brutos/ibge/RJ_setores_CD2022.zip  (scripts/00_baixar_ibge.py)
 Saídas:   dados/processados/temperatura_setores.csv
