@@ -1,0 +1,240 @@
+[
+ {
+  "id": "ibge_setores",
+  "escala": "território (setor censitário)",
+  "titulo": "Censo Demográfico 2022 – Agregados por setores censitários (Básico, Demografia, Cor ou raça)",
+  "autor": "IBGE",
+  "ano": "2024–2026 (versões dos arquivos: básico 20/05/2026)",
+  "link": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/"
+ },
+ {
+  "id": "ibge_renda",
+  "escala": "território (setor censitário)",
+  "titulo": "Censo Demográfico 2022 – Agregados por setores censitários: Rendimento do Responsável",
+  "autor": "IBGE",
+  "ano": "2026 (arquivo de 08/05/2026)",
+  "link": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios_Rendimento_do_Responsavel/"
+ },
+ {
+  "id": "ibge_parentesco",
+  "escala": "território (setor censitário)",
+  "titulo": "Censo Demográfico 2022 – Agregados por setores censitários: Parentesco (sexo da pessoa responsável; responsável sem cônjuge com filhos) e Cor ou raça por sexo",
+  "autor": "IBGE",
+  "ano": "2024–2025",
+  "link": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Setor_csv/",
+  "nota": "Variáveis V01008 (mulheres), V01062/V01063 (responsável homem/mulher), V01204 (mulher responsável sem cônjuge com filhos ou enteados), V01328/V01330 (mulheres pretas/pardas)."
+ },
+ {
+  "id": "calendarios",
+  "escala": "rede de ensino",
+  "titulo": "Calendários escolares: SME-Rio 2023 (Ensino Fundamental, anexo à Res. SME 362/2022 alt. pela Res. 427/2023), Res. SME nº 497/2024 (2025) e Res. SME nº 550/2025 (2026); SEEDUC-RJ 2026 (Res. 6392/2025, por fonte secundária)",
+  "autor": "Secretaria Municipal de Educação do Rio de Janeiro; SEEDUC-RJ",
+  "ano": "2022–2025",
+  "link": "https://educacao.prefeitura.rio/calendarios-escolares-2026/",
+  "nota": "Calendário SME 2024 e calendários SEEDUC 2023–2025 não localizados: datas aproximadas, sinalizadas no atlas."
+ },
+ {
+  "id": "ibge_entorno",
+  "escala": "território (setor censitário; levantado por face de quadra)",
+  "titulo": "Censo Demográfico 2022 – Características urbanísticas do entorno dos domicílios (moradores por arborização da face)",
+  "autor": "IBGE",
+  "ano": "2025",
+  "link": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios_Caracteristicas_urbanisticas_do_entorno_dos_domicilios/"
+ },
+ {
+  "id": "ibge_malha",
+  "escala": "território",
+  "titulo": "Malha de setores censitários e de bairros do Censo 2022 (RJ)",
+  "autor": "IBGE",
+  "ano": "2024",
+  "link": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/malha_com_atributos/"
+ },
+ {
+  "id": "landsat",
+  "escala": "território (pixel de 30 m, resumido por setor)",
+  "titulo": "Landsat 8-9 Collection 2 Level-2, banda de temperatura de superfície (ST_B10)",
+  "autor": "USGS/NASA, distribuído pelo Microsoft Planetary Computer (STAC + Data API)",
+  "ano": "verões 2022/23 a 2025/26 (25 cenas sem excesso de nuvem, órbita 217/076, por volta das 09h50)",
+  "link": "https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2"
+ },
+ {
+  "id": "atlas_termico",
+  "escala": "referência de método (não usamos os dados dele)",
+  "titulo": "Atlas Interativo de Desigualdade Térmica – Rio de Janeiro",
+  "autor": "Frederico A. de Gomes Filho (IESP-UERJ)",
+  "ano": "s.d. (consultado em 2026)",
+  "link": "https://fredericofilho-iesp.github.io/atlas-desigualdade-termica/rio/?lang=pt"
+ },
+ {
+  "id": "fogo_api",
+  "escala": "ponto (ocorrência georreferenciada)",
+  "titulo": "Base de dados de tiroteios – API v2",
+  "autor": "Instituto Fogo Cruzado",
+  "ano": "consulta 2023 até a data do download",
+  "link": "https://api.fogocruzado.org.br/docs"
+ },
+ {
+  "id": "es1",
+  "escala": "território (Maré: 45 escolas; Manguinhos: 7 escolas; nomes sigilosos)",
+  "titulo": "Educação Sob Cerco: escolas do Grande Rio impactadas pela violência armada",
+  "autor": "Instituto Fogo Cruzado / GENI-UFF / CERES, apoio UNICEF",
+  "ano": "s.d. (dados de 2022)",
+  "link": "https://fogocruzado.org.br",
+  "nota": "Tabela 1: em 2022, 276 tiroteios em ações policiais na vizinhança das 45 escolas públicas da Maré e 42 na vizinhança das 7 escolas de Manguinhos."
+ },
+ {
+  "id": "es2",
+  "escala": "território / rede (sem identificação das escolas)",
+  "titulo": "Educação Sob Cerco: efeitos da violência armada no aprendizado e abandono escolar nas escolas do Grande Rio",
+  "autor": "Instituto Fogo Cruzado / GENI-UFF / CERES, apoio UNICEF",
+  "ano": "2025",
+  "link": "https://fogocruzado.org.br"
+ },
+ {
+  "id": "percursos",
+  "escala": "cidade / bairro / escola (perímetro de 250 m)",
+  "titulo": "Percursos Interrompidos: efeitos da violência armada na mobilidade de crianças e adolescentes no Rio de Janeiro",
+  "autor": "Instituto Fogo Cruzado / GENI-UFF, apoio UNICEF",
+  "ano": "s.d. (dados de jan/2023 a jul/2025)",
+  "link": "https://fogocruzado.org.br",
+  "nota": "Usa perímetro de 250 m em torno de cada escola e foca em dias letivos, das 06h30 às 18h30. O relatório mede interrupções de transporte; o atlas adota o mesmo raio e horário para tiroteios."
+ },
+ {
+  "id": "cprm",
+  "escala": "território (manchas; % da área do raio)",
+  "titulo": "Cartas de Suscetibilidade a Movimentos Gravitacionais de Massa e Inundações – Rio de Janeiro (classe Alta)",
+  "autor": "CPRM / Serviço Geológico do Brasil; compilação pública da Casa Fluminense (camada 'Risco alto a inundação e deslizamento')",
+  "ano": "2017 (validação de campo em 2014)",
+  "link": "https://services7.arcgis.com/LJFGxPAuvB8bqgFG/arcgis/rest/services/Merge_inund_desli_v01/FeatureServer",
+  "nota": "Suscetibilidade = propensão do terreno a alagar ou deslizar; não é registro de evento nem considera obras de drenagem."
+ },
+ {
+  "id": "alertario",
+  "escala": "estação pluviométrica (as mais próximas ficam a 2,6–4,8 km das escolas)",
+  "titulo": "Dados Pluviométricos do Sistema Alerta Rio – 33 estações da cidade, 2023 a 2026",
+  "autor": "Prefeitura da Cidade do Rio de Janeiro – Sistema Alerta Rio (Fundação GEO-Rio)",
+  "ano": "2023–2026 (2026 até a data do download)",
+  "link": "https://alertario.rio.rj.gov.br/download/dados-pluviometricos/",
+  "nota": "Registros a cada 15 min até 2024 e a cada 5 min depois. Coordenadas das estações: camada 'Estações Alerta Rio' da Prefeitura."
+ },
+ {
+  "id": "adaptabrasil",
+  "escala": "município",
+  "titulo": "AdaptaBrasil MCTI – Risco Climático: Desastres geo-hidrológicos (inundações, enxurradas e alagamentos)",
+  "autor": "Ministério da Ciência, Tecnologia e Inovação (MCTI)",
+  "ano": "consultado em 02/12/2026 (cenário presente)",
+  "link": "https://sistema.adaptabrasil.mcti.gov.br/"
+ },
+ {
+  "id": "sme_escolas",
+  "escala": "ponto (escola)",
+  "titulo": "Escolas municipais (camada SME/SIURB)",
+  "autor": "Prefeitura da Cidade do Rio de Janeiro",
+  "ano": "consultado em 02/12/2026",
+  "link": "https://pgeo3.rio.rj.gov.br/arcgis/rest/services/Educacao/SME/MapServer/1"
+ },
+ {
+  "id": "seeduc_escolas",
+  "escala": "ponto (escola)",
+  "titulo": "SEEDUC_RJ – Escolas Estaduais (camada ArcGIS pública com o cadastro da SEEDUC-RJ)",
+  "autor": "SEEDUC-RJ (dados); hospedagem: Northwestern University",
+  "ano": "consultado em 02/12/2026",
+  "link": "https://services.arcgis.com/aScBVpZOvioggfOZ/arcgis/rest/services/SEEDUC_RJ___Escolas_Estaduais/FeatureServer"
+ },
+ {
+  "id": "inep_inse",
+  "escala": "escola",
+  "titulo": "Indicador de Nível Socioeconômico das escolas (INSE) – Saeb 2023",
+  "autor": "INEP",
+  "ano": "2023",
+  "link": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2023/nivel_socioeconomico/INSE_2023_escolas.xlsx"
+ },
+ {
+  "id": "inep_icg",
+  "escala": "escola",
+  "titulo": "Indicador de Complexidade de Gestão da Escola (ICG)",
+  "autor": "INEP",
+  "ano": "2025",
+  "link": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2025/ICG_2025_ESCOLAS.zip"
+ },
+ {
+  "id": "inep_afd",
+  "escala": "escola",
+  "titulo": "Indicador de Adequação da Formação Docente (AFD)",
+  "autor": "INEP",
+  "ano": "2025",
+  "link": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2025/AFD_2025_ESCOLAS.zip"
+ },
+ {
+  "id": "inep_ird",
+  "escala": "escola",
+  "titulo": "Indicador de Regularidade do Corpo Docente (IRD)",
+  "autor": "INEP",
+  "ano": "2025",
+  "link": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2025/IRD_2025_ESCOLAS.zip"
+ },
+ {
+  "id": "inep_tdi",
+  "escala": "escola",
+  "titulo": "Taxas de Distorção Idade-Série (TDI)",
+  "autor": "INEP",
+  "ano": "2025",
+  "link": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2025/TDI_2025_ESCOLAS.zip"
+ },
+ {
+  "id": "inep_rend",
+  "escala": "escola",
+  "titulo": "Taxas de Rendimento Escolar (aprovação, reprovação, abandono)",
+  "autor": "INEP",
+  "ano": "2025",
+  "link": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2025/tx_rend_escolas_2025.zip"
+ },
+ {
+  "id": "inep_ideb",
+  "escala": "escola",
+  "titulo": "IDEB – resultados por escola (anos iniciais, anos finais, ensino médio)",
+  "autor": "INEP",
+  "ano": "2025",
+  "link": "https://download.inep.gov.br/ideb/resultados/"
+ },
+ {
+  "id": "escolas",
+  "escala": "escola",
+  "titulo": "Fichas das escolas com dados do Censo Escolar/INEP (matrículas, turnos, infraestrutura)",
+  "autor": "escol.as",
+  "ano": "consultado em 2026",
+  "link": "https://escol.as"
+ },
+ {
+  "id": "osm",
+  "escala": "ponto",
+  "titulo": "OpenStreetMap – posição dos pontos parceiros (Museu da Maré e Museu da Vida)",
+  "autor": "Colaboradores do OpenStreetMap (ODbL)",
+  "ano": "consultado em 02/12/2026",
+  "link": "https://www.openstreetmap.org/copyright"
+ },
+ {
+  "id": "sbt_20250926",
+  "escala": "evento do projeto",
+  "titulo": "Operação no Complexo da Maré tem tiroteio e Linha Amarela fechada",
+  "autor": "SBT News",
+  "ano": "26/09/2025",
+  "link": "https://sbtnews.sbt.com.br/noticia/policia/operacao-no-complexo-da-mare-tem-tiroteio-e-linha-amarela-fechada"
+ },
+ {
+  "id": "abr_20260807",
+  "escala": "evento do projeto",
+  "titulo": "Rio tem previsão de rajadas acima de 90 km/h nesta sexta-feira",
+  "autor": "Radioagência Nacional (EBC/Agência Brasil)",
+  "ano": "07/08/2026",
+  "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-08/rio-tem-previsao-de-rajadas-acima-de-90-kmh-nesta-sexta-feira"
+ },
+ {
+  "id": "openfreemap",
+  "escala": "mapa de fundo",
+  "titulo": "OpenFreeMap – blocos vetoriais abertos (sem chave de API), dados © OpenStreetMap; cores próprias do atlas",
+  "autor": "OpenFreeMap / colaboradores do OpenStreetMap",
+  "ano": "2026",
+  "link": "https://openfreemap.org"
+ }
+]

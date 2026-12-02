@@ -1,0 +1,6 @@
+# Scripts 00, 01, 03 e 09 (rodam no seu computador):
+pyshp
+shapely
+httpx
+# Script 02 (temperatura) – rodar no Google Colab:
+# planetary-computer pystac-client rasterio geopandas

@@ -1,0 +1,170 @@
+{
+ "fonte": "USGS Landsat 8-9 Collection 2 Level-2 (banda ST_B10), via Microsoft Planetary Computer (STAC + Data API)",
+ "verao": "1º/dez a 31/mar de 2022/23, 2023/24, 2024/25 e 2025/26",
+ "orbita_linha": "217/076",
+ "horario_aprox": "cerca de 09h50 (horário de Brasília)",
+ "cenas": [
+  {
+   "id": "LC09_L2SP_217076_20221225_02_T1",
+   "data": "2022-12-25",
+   "nuvem_cena": 21.55,
+   "pixels_validos": 0.5
+  },
+  {
+   "id": "LC08_L2SP_217076_20230102_02_T1",
+   "data": "2023-01-02",
+   "nuvem_cena": 8.43,
+   "pixels_validos": 0.643
+  },
+  {
+   "id": "LC08_L2SP_217076_20230118_02_T1",
+   "data": "2023-01-18",
+   "nuvem_cena": 11.0,
+   "pixels_validos": 0.508
+  },
+  {
+   "id": "LC09_L2SP_217076_20230126_02_T1",
+   "data": "2023-01-26",
+   "nuvem_cena": 12.0,
+   "pixels_validos": 0.284
+  },
+  {
+   "id": "LC09_L2SP_217076_20230227_02_T1",
+   "data": "2023-02-27",
+   "nuvem_cena": 7.72,
+   "pixels_validos": 0.46
+  },
+  {
+   "id": "LC08_L2SP_217076_20230323_02_T1",
+   "data": "2023-03-23",
+   "nuvem_cena": 13.84,
+   "pixels_validos": 0.556
+  },
+  {
+   "id": "LC08_L2SP_217076_20231220_02_T1",
+   "data": "2023-12-20",
+   "nuvem_cena": 16.38,
+   "pixels_validos": 0.345
+  },
+  {
+   "id": "LC09_L2SP_217076_20240129_02_T1",
+   "data": "2024-01-29",
+   "nuvem_cena": 14.94,
+   "pixels_validos": 0.408
+  },
+  {
+   "id": "LC09_L2SP_217076_20240301_02_T1",
+   "data": "2024-03-01",
+   "nuvem_cena": 23.5,
+   "pixels_validos": 0.283
+  },
+  {
+   "id": "LC09_L2SP_217076_20240317_02_T1",
+   "data": "2024-03-17",
+   "nuvem_cena": 0.92,
+   "pixels_validos": 0.651
+  },
+  {
+   "id": "LC08_L2SP_217076_20241206_02_T1",
+   "data": "2024-12-06",
+   "nuvem_cena": 13.86,
+   "pixels_validos": 0.412
+  },
+  {
+   "id": "LC08_L2SP_217076_20250123_02_T1",
+   "data": "2025-01-23",
+   "nuvem_cena": 24.93,
+   "pixels_validos": 0.41
+  },
+  {
+   "id": "LC08_L2SP_217076_20250208_02_T1",
+   "data": "2025-02-08",
+   "nuvem_cena": 12.75,
+   "pixels_validos": 0.495
+  },
+  {
+   "id": "LC09_L2SP_217076_20250216_02_T1",
+   "data": "2025-02-16",
+   "nuvem_cena": 0.37,
+   "pixels_validos": 0.652
+  },
+  {
+   "id": "LC08_L2SP_217076_20250224_02_T1",
+   "data": "2025-02-24",
+   "nuvem_cena": 1.72,
+   "pixels_validos": 0.65
+  },
+  {
+   "id": "LC09_L2SP_217076_20250304_02_T1",
+   "data": "2025-03-04",
+   "nuvem_cena": 15.53,
+   "pixels_validos": 0.444
+  },
+  {
+   "id": "LC08_L2SP_217076_20250312_02_T1",
+   "data": "2025-03-12",
+   "nuvem_cena": 15.95,
+   "pixels_validos": 0.424
+  },
+  {
+   "id": "LC08_L2SP_217076_20250328_02_T1",
+   "data": "2025-03-28",
+   "nuvem_cena": 4.51,
+   "pixels_validos": 0.522
+  },
+  {
+   "id": "LC09_L2SP_217076_20251201_02_T1",
+   "data": "2025-12-01",
+   "nuvem_cena": 16.4,
+   "pixels_validos": 0.495
+  },
+  {
+   "id": "LC08_L2SP_217076_20260110_02_T1",
+   "data": "2026-01-10",
+   "nuvem_cena": 7.27,
+   "pixels_validos": 0.64
+  },
+  {
+   "id": "LC08_L2SP_217076_20260126_02_T1",
+   "data": "2026-01-26",
+   "nuvem_cena": 31.35,
+   "pixels_validos": 0.365
+  },
+  {
+   "id": "LC09_L2SP_217076_20260219_02_T1",
+   "data": "2026-02-19",
+   "nuvem_cena": 34.59,
+   "pixels_validos": 0.406
+  },
+  {
+   "id": "LC09_L2SP_217076_20260307_02_T1",
+   "data": "2026-03-07",
+   "nuvem_cena": 27.54,
+   "pixels_validos": 0.425
+  },
+  {
+   "id": "LC08_L2SP_217076_20260315_02_T1",
+   "data": "2026-03-15",
+   "nuvem_cena": 3.41,
+   "pixels_validos": 0.65
+  },
+  {
+   "id": "LC09_L2SP_217076_20260323_02_T1",
+   "data": "2026-03-23",
+   "nuvem_cena": 13.79,
+   "pixels_validos": 0.397
+  }
+ ],
+ "n_cenas": 25,
+ "mediana_cidade_c": 41.45,
+ "quintis_dif": [
+  -3.27,
+  -0.9,
+  0.73,
+  1.9
+ ],
+ "n_setores_com_valor": 13776,
+ "n_setores": 13782,
+ "obs_por_pixel_mediana": 19,
+ "metodo": "mediana por pixel das cenas, sem nuvem/sombra/cirro/água; média dos pixels por setor; diferença para a mediana dos setores da cidade"
+}

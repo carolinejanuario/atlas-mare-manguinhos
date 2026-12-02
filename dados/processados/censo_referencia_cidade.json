@@ -1,0 +1,94 @@
+{
+ "fonte": "IBGE, Censo Demográfico 2022, agregados por setor censitário",
+ "n_setores_cidade": 13782,
+ "quintis": {
+  "renda_med": [
+   1212.0,
+   1600.0,
+   2500.0,
+   5000.0
+  ],
+  "pct_pp": [
+   0.332,
+   0.5166,
+   0.6258,
+   0.7054
+  ],
+  "pct_60": [
+   0.1238,
+   0.1815,
+   0.2391,
+   0.2962
+  ],
+  "pct_04": [
+   0.0307,
+   0.0411,
+   0.0521,
+   0.0667
+  ],
+  "pct_arv": [
+   0.181,
+   0.665,
+   0.9688,
+   1.0
+  ],
+  "pct_mulh": [
+   0.5149,
+   0.5302,
+   0.5445,
+   0.5623
+  ],
+  "pct_resp_mulh": [
+   0.4807,
+   0.5285,
+   0.5676,
+   0.6101
+  ],
+  "pct_maes_solo": [
+   0.1086,
+   0.1392,
+   0.1653,
+   0.1979
+  ],
+  "pct_mulh_pp": [
+   0.1847,
+   0.2737,
+   0.3277,
+   0.3706
+  ]
+ },
+ "mediana_cidade": {
+  "renda_med": 2000.0,
+  "pct_pp": 0.5771,
+  "pct_60": 0.2112,
+  "pct_04": 0.0463,
+  "pct_arv": 0.843,
+  "pct_mulh": 0.5373,
+  "pct_resp_mulh": 0.5486,
+  "pct_maes_solo": 0.1522,
+  "pct_mulh_pp": 0.3034
+ },
+ "n_validos": {
+  "renda_med": 13368,
+  "pct_pp": 13239,
+  "pct_60": 13186,
+  "pct_04": 13117,
+  "pct_arv": 13255,
+  "pct_mulh": 13370,
+  "pct_resp_mulh": 13348,
+  "pct_maes_solo": 13245,
+  "pct_mulh_pp": 13004
+ },
+ "media_ponderada_cidade": {
+  "renda_med": 3387.0785,
+  "pct_pp": 0.5317,
+  "pct_60": 0.2092,
+  "pct_04": 0.0491,
+  "pct_arv": 0.6579,
+  "pct_mulh": 0.539,
+  "pct_resp_mulh": 0.5441,
+  "pct_maes_solo": 0.1543,
+  "pct_mulh_pp": 0.2826
+ },
+ "pop_cidade": 6211223.0
+}

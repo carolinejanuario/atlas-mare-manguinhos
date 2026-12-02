@@ -1,0 +1,1991 @@
+{
+ "fonte": "Sistema Alerta Rio (Prefeitura do Rio) – Dados Pluviométricos",
+ "link": "https://alertario.rio.rj.gov.br/download/dados-pluviometricos/",
+ "baixado_em": "2026-12-02",
+ "limiares": {
+  "dia_mm": 50.0,
+  "hora_mm": 25.0
+ },
+ "estacoes": [
+  {
+   "cod": 1,
+   "nome": "Vidigal",
+   "lat": -22.992500000514937,
+   "lng": -43.233060001046375,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1276.0,
+     "dias_chuva_50mm": 5,
+     "dias_chuva_forte_1h": 6,
+     "max_1h_mm": 60.8,
+     "max_1h_quando": "07/02/2023 20:15",
+     "max_24h_mm": 112.0,
+     "max_24h_quando": "08/04/2023 23:00",
+     "cobertura": 0.998
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1263.4,
+     "dias_chuva_50mm": 7,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 57.6,
+     "max_1h_quando": "21/01/2024 03:15",
+     "max_24h_mm": 81.6,
+     "max_24h_quando": "21/01/2024 23:30",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 712.4,
+     "dias_chuva_50mm": 1,
+     "dias_chuva_forte_1h": 1,
+     "max_1h_mm": 30.0,
+     "max_1h_quando": "05/04/2025 03:35",
+     "max_24h_mm": 72.2,
+     "max_24h_quando": "20/03/2025 02:40",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1632.6,
+     "dias_chuva_50mm": 2,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 43.6,
+     "max_1h_quando": "11/02/2026 20:30",
+     "max_24h_mm": 61.8,
+     "max_24h_quando": "16/06/2026 14:50",
+     "cobertura": 0.997
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 4.4,
+    "2026-08-07": 0.2
+   }
+  },
+  {
+   "cod": 2,
+   "nome": "Urca",
+   "lat": -22.955830000245708,
+   "lng": -43.16667000015011,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1115.0,
+     "dias_chuva_50mm": 4,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 41.6,
+     "max_1h_quando": "08/04/2023 04:15",
+     "max_24h_mm": 94.6,
+     "max_24h_quando": "09/04/2023 00:45",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1086.2,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 62.8,
+     "max_1h_quando": "21/01/2024 03:00",
+     "max_24h_mm": 90.0,
+     "max_24h_quando": "22/01/2024 01:45",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 766.0,
+     "dias_chuva_50mm": 2,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 43.2,
+     "max_1h_quando": "12/03/2025 20:00",
+     "max_24h_mm": 89.4,
+     "max_24h_quando": "05/04/2025 04:55",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1551.4,
+     "dias_chuva_50mm": 2,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 36.0,
+     "max_1h_quando": "07/11/2026 16:25",
+     "max_24h_mm": 67.8,
+     "max_24h_quando": "27/02/2026 16:45",
+     "cobertura": 0.997
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 3.6,
+    "2026-08-07": 0.0
+   }
+  },
+  {
+   "cod": 3,
+   "nome": "Rocinha",
+   "lat": -22.98583000052266,
+   "lng": -43.245000000811785,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1915.2,
+     "dias_chuva_50mm": 11,
+     "dias_chuva_forte_1h": 8,
+     "max_1h_mm": 57.2,
+     "max_1h_quando": "07/02/2023 20:00",
+     "max_24h_mm": 178.8,
+     "max_24h_quando": "14/10/2023 19:15",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1634.4,
+     "dias_chuva_50mm": 10,
+     "dias_chuva_forte_1h": 5,
+     "max_1h_mm": 56.8,
+     "max_1h_quando": "21/01/2024 03:15",
+     "max_24h_mm": 113.8,
+     "max_24h_quando": "14/01/2024 13:15",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 1206.2,
+     "dias_chuva_50mm": 6,
+     "dias_chuva_forte_1h": 2,
+     "max_1h_mm": 30.4,
+     "max_1h_quando": "05/04/2025 03:40",
+     "max_24h_mm": 121.0,
+     "max_24h_quando": "02/07/2025 20:05",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 2803.4,
+     "dias_chuva_50mm": 14,
+     "dias_chuva_forte_1h": 10,
+     "max_1h_mm": 51.4,
+     "max_1h_quando": "11/02/2026 20:40",
+     "max_24h_mm": 257.0,
+     "max_24h_quando": "16/06/2026 15:25",
+     "cobertura": 0.997
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 5.0,
+    "2026-08-07": 0.2
+   }
+  },
+  {
+   "cod": 4,
+   "nome": "Tijuca",
+   "lat": -22.93194000111774,
+   "lng": -43.2216700006933,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1483.2,
+     "dias_chuva_50mm": 5,
+     "dias_chuva_forte_1h": 5,
+     "max_1h_mm": 52.4,
+     "max_1h_quando": "07/02/2023 20:15",
+     "max_24h_mm": 124.4,
+     "max_24h_quando": "08/02/2023 10:00",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1261.0,
+     "dias_chuva_50mm": 5,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 43.8,
+     "max_1h_quando": "21/01/2024 03:00",
+     "max_24h_mm": 138.8,
+     "max_24h_quando": "23/03/2024 07:30",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 1042.4,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 1,
+     "max_1h_mm": 36.2,
+     "max_1h_quando": "28/11/2025 21:10",
+     "max_24h_mm": 151.6,
+     "max_24h_quando": "05/04/2025 18:30",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1782.0,
+     "dias_chuva_50mm": 6,
+     "dias_chuva_forte_1h": 5,
+     "max_1h_mm": 44.6,
+     "max_1h_quando": "04/01/2026 08:15",
+     "max_24h_mm": 121.2,
+     "max_24h_quando": "20/01/2026 13:55",
+     "cobertura": 0.988
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 7.2,
+    "2026-08-07": 0.2
+   }
+  },
+  {
+   "cod": 5,
+   "nome": "Santa Teresa",
+   "lat": -22.931670000124075,
+   "lng": -43.19638999984398,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1356.2,
+     "dias_chuva_50mm": 4,
+     "dias_chuva_forte_1h": 7,
+     "max_1h_mm": 39.8,
+     "max_1h_quando": "07/02/2023 20:15",
+     "max_24h_mm": 102.2,
+     "max_24h_quando": "08/02/2023 08:45",
+     "cobertura": 0.998
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1061.0,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 1,
+     "max_1h_mm": 52.4,
+     "max_1h_quando": "21/01/2024 02:45",
+     "max_24h_mm": 91.8,
+     "max_24h_quando": "23/03/2024 00:45",
+     "cobertura": 0.981
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 839.8,
+     "dias_chuva_50mm": 2,
+     "dias_chuva_forte_1h": 1,
+     "max_1h_mm": 59.0,
+     "max_1h_quando": "12/03/2025 19:45",
+     "max_24h_mm": 92.8,
+     "max_24h_quando": "05/04/2025 15:10",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1732.8,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 2,
+     "max_1h_mm": 25.8,
+     "max_1h_quando": "07/11/2026 16:20",
+     "max_24h_mm": 87.6,
+     "max_24h_quando": "27/02/2026 11:55",
+     "cobertura": 0.994
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 6.6,
+    "2026-08-07": 0.0
+   }
+  },
+  {
+   "cod": 6,
+   "nome": "Copacabana",
+   "lat": -22.98639000063296,
+   "lng": -43.18944000029071,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1002.4,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 64.8,
+     "max_1h_quando": "07/02/2023 20:15",
+     "max_24h_mm": 90.4,
+     "max_24h_quando": "07/02/2023 23:30",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1141.0,
+     "dias_chuva_50mm": 4,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 50.8,
+     "max_1h_quando": "21/01/2024 03:30",
+     "max_24h_mm": 82.4,
+     "max_24h_quando": "22/01/2024 01:45",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 771.0,
+     "dias_chuva_50mm": 1,
+     "dias_chuva_forte_1h": 2,
+     "max_1h_mm": 38.6,
+     "max_1h_quando": "05/04/2025 03:35",
+     "max_24h_mm": 89.6,
+     "max_24h_quando": "05/04/2025 14:45",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1618.0,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 7,
+     "max_1h_mm": 40.6,
+     "max_1h_quando": "01/02/2026 21:30",
+     "max_24h_mm": 74.8,
+     "max_24h_quando": "09/02/2026 20:00",
+     "cobertura": 0.997
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 12.6,
+    "2026-08-07": 0.2
+   }
+  },
+  {
+   "cod": 7,
+   "nome": "Grajaú",
+   "lat": -22.92222000088089,
+   "lng": -43.267499999995735,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1295.0,
+     "dias_chuva_50mm": 4,
+     "dias_chuva_forte_1h": 9,
+     "max_1h_mm": 61.8,
+     "max_1h_quando": "30/03/2023 20:15",
+     "max_24h_mm": 96.0,
+     "max_24h_quando": "09/04/2023 02:30",
+     "cobertura": 0.997
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1036.8,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 33.2,
+     "max_1h_quando": "31/01/2024 18:45",
+     "max_24h_mm": 125.8,
+     "max_24h_quando": "05/06/2024 08:45",
+     "cobertura": 0.998
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 953.4,
+     "dias_chuva_50mm": 4,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 38.0,
+     "max_1h_quando": "08/01/2025 18:30",
+     "max_24h_mm": 131.4,
+     "max_24h_quando": "05/04/2025 14:30",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1529.0,
+     "dias_chuva_50mm": 5,
+     "dias_chuva_forte_1h": 8,
+     "max_1h_mm": 43.2,
+     "max_1h_quando": "16/10/2026 03:15",
+     "max_24h_mm": 94.8,
+     "max_24h_quando": "27/02/2026 19:00",
+     "cobertura": 0.993
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 3.6,
+    "2026-08-07": 0.2
+   }
+  },
+  {
+   "cod": 8,
+   "nome": "Ilha do Governador",
+   "lat": -22.81806000123889,
+   "lng": -43.21028000095008,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1123.8,
+     "dias_chuva_50mm": 2,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 47.6,
+     "max_1h_quando": "07/02/2023 18:45",
+     "max_24h_mm": 100.6,
+     "max_24h_quando": "08/02/2023 10:45",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1047.8,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 5,
+     "max_1h_mm": 47.4,
+     "max_1h_quando": "21/01/2024 03:00",
+     "max_24h_mm": 76.0,
+     "max_24h_quando": "23/03/2024 00:45",
+     "cobertura": 0.994
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 743.8,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 72.2,
+     "max_1h_quando": "19/04/2025 21:55",
+     "max_24h_mm": 181.4,
+     "max_24h_quando": "14/05/2025 10:15",
+     "cobertura": 0.998
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1331.4,
+     "dias_chuva_50mm": 5,
+     "dias_chuva_forte_1h": 9,
+     "max_1h_mm": 45.0,
+     "max_1h_quando": "19/02/2026 20:25",
+     "max_24h_mm": 87.0,
+     "max_24h_quando": "20/01/2026 13:15",
+     "cobertura": 0.99
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 2.6,
+    "2026-08-07": 0.4
+   }
+  },
+  {
+   "cod": 9,
+   "nome": "Penha",
+   "lat": -22.844440000797345,
+   "lng": -43.275280000542814,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1000.2,
+     "dias_chuva_50mm": 1,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 51.0,
+     "max_1h_quando": "07/02/2023 18:30",
+     "max_24h_mm": 122.8,
+     "max_24h_quando": "08/02/2023 02:00",
+     "cobertura": 0.99
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 984.6,
+     "dias_chuva_50mm": 1,
+     "dias_chuva_forte_1h": 5,
+     "max_1h_mm": 36.2,
+     "max_1h_quando": "04/02/2024 18:15",
+     "max_24h_mm": 67.4,
+     "max_24h_quando": "14/01/2024 10:00",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 639.0,
+     "dias_chuva_50mm": 0,
+     "dias_chuva_forte_1h": 1,
+     "max_1h_mm": 32.0,
+     "max_1h_quando": "28/11/2025 21:10",
+     "max_24h_mm": 67.8,
+     "max_24h_quando": "05/04/2025 06:05",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1013.6,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 2,
+     "max_1h_mm": 32.0,
+     "max_1h_quando": "19/01/2026 21:25",
+     "max_24h_mm": 99.0,
+     "max_24h_quando": "20/01/2026 12:30",
+     "cobertura": 0.995
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 6.8,
+    "2026-08-07": 0.2
+   }
+  },
+  {
+   "cod": 10,
+   "nome": "Madureira",
+   "lat": -22.873330001019156,
+   "lng": -43.338890000057184,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1075.0,
+     "dias_chuva_50mm": 1,
+     "dias_chuva_forte_1h": 1,
+     "max_1h_mm": 41.8,
+     "max_1h_quando": "30/03/2023 20:30",
+     "max_24h_mm": 63.8,
+     "max_24h_quando": "08/02/2023 00:15",
+     "cobertura": 0.996
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1113.0,
+     "dias_chuva_50mm": 5,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 56.8,
+     "max_1h_quando": "14/01/2024 01:00",
+     "max_24h_mm": 187.4,
+     "max_24h_quando": "14/01/2024 04:30",
+     "cobertura": 0.998
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 780.4,
+     "dias_chuva_50mm": 2,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 51.8,
+     "max_1h_quando": "25/01/2025 17:25",
+     "max_24h_mm": 67.2,
+     "max_24h_quando": "05/04/2025 06:00",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1199.4,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 5,
+     "max_1h_mm": 42.0,
+     "max_1h_quando": "09/02/2026 18:30",
+     "max_24h_mm": 97.0,
+     "max_24h_quando": "09/02/2026 19:15",
+     "cobertura": 0.987
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 2.4,
+    "2026-08-07": 0.6
+   }
+  },
+  {
+   "cod": 11,
+   "nome": "Irajá",
+   "lat": -22.826940000782265,
+   "lng": -43.336940000996194,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1051.2,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 44.2,
+     "max_1h_quando": "28/02/2023 22:00",
+     "max_24h_mm": 102.8,
+     "max_24h_quando": "07/02/2023 23:30",
+     "cobertura": 0.995
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1150.6,
+     "dias_chuva_50mm": 4,
+     "dias_chuva_forte_1h": 6,
+     "max_1h_mm": 75.6,
+     "max_1h_quando": "14/01/2024 00:30",
+     "max_24h_mm": 213.6,
+     "max_24h_quando": "14/01/2024 09:00",
+     "cobertura": 0.99
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 630.2,
+     "dias_chuva_50mm": 0,
+     "dias_chuva_forte_1h": 0,
+     "max_1h_mm": 20.6,
+     "max_1h_quando": "24/11/2025 19:30",
+     "max_24h_mm": 74.6,
+     "max_24h_quando": "05/04/2025 06:20",
+     "cobertura": 0.987
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1152.2,
+     "dias_chuva_50mm": 4,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 46.2,
+     "max_1h_quando": "23/02/2026 14:00",
+     "max_24h_mm": 81.0,
+     "max_24h_quando": "20/01/2026 12:00",
+     "cobertura": 0.984
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 8.2,
+    "2026-08-07": 0.2
+   }
+  },
+  {
+   "cod": 12,
+   "nome": "Bangu",
+   "lat": -22.880280000470815,
+   "lng": -43.46583000079391,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1133.6,
+     "dias_chuva_50mm": 4,
+     "dias_chuva_forte_1h": 7,
+     "max_1h_mm": 70.0,
+     "max_1h_quando": "11/03/2023 19:00",
+     "max_24h_mm": 99.2,
+     "max_24h_quando": "29/01/2023 16:45",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1177.8,
+     "dias_chuva_50mm": 5,
+     "dias_chuva_forte_1h": 6,
+     "max_1h_mm": 43.2,
+     "max_1h_quando": "21/02/2024 23:30",
+     "max_24h_mm": 148.0,
+     "max_24h_quando": "14/01/2024 09:45",
+     "cobertura": 0.994
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 851.2,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 47.8,
+     "max_1h_quando": "19/03/2025 20:20",
+     "max_24h_mm": 103.4,
+     "max_24h_quando": "05/04/2025 04:30",
+     "cobertura": 0.996
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1447.0,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 10,
+     "max_1h_mm": 35.8,
+     "max_1h_quando": "06/02/2026 00:20",
+     "max_24h_mm": 73.4,
+     "max_24h_quando": "06/02/2026 03:15",
+     "cobertura": 0.989
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 0.6,
+    "2026-08-07": 0.2
+   }
+  },
+  {
+   "cod": 13,
+   "nome": "Piedade",
+   "lat": -22.89182000035137,
+   "lng": -43.310050001284644,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1063.2,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 61.4,
+     "max_1h_quando": "30/03/2023 20:15",
+     "max_24h_mm": 68.0,
+     "max_24h_quando": "09/04/2023 02:15",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 879.0,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 37.6,
+     "max_1h_quando": "21/01/2024 02:45",
+     "max_24h_mm": 92.8,
+     "max_24h_quando": "14/01/2024 10:45",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 782.0,
+     "dias_chuva_50mm": 1,
+     "dias_chuva_forte_1h": 2,
+     "max_1h_mm": 38.6,
+     "max_1h_quando": "28/11/2025 21:00",
+     "max_24h_mm": 67.2,
+     "max_24h_quando": "05/04/2025 05:20",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1171.2,
+     "dias_chuva_50mm": 2,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 51.2,
+     "max_1h_quando": "09/02/2026 18:45",
+     "max_24h_mm": 110.4,
+     "max_24h_quando": "09/02/2026 19:25",
+     "cobertura": 0.997
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 2.6,
+    "2026-08-07": 0.2
+   }
+  },
+  {
+   "cod": 14,
+   "nome": "Jacarepaguá/Tanque",
+   "lat": -22.912500000661126,
+   "lng": -43.364720000703926,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1173.0,
+     "dias_chuva_50mm": 2,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 48.4,
+     "max_1h_quando": "23/01/2023 15:00",
+     "max_24h_mm": 70.8,
+     "max_24h_quando": "24/01/2023 00:30",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1038.2,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 55.6,
+     "max_1h_quando": "21/01/2024 02:45",
+     "max_24h_mm": 100.2,
+     "max_24h_quando": "14/01/2024 03:45",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 875.0,
+     "dias_chuva_50mm": 1,
+     "dias_chuva_forte_1h": 1,
+     "max_1h_mm": 46.4,
+     "max_1h_quando": "25/01/2025 17:10",
+     "max_24h_mm": 103.6,
+     "max_24h_quando": "05/04/2025 05:30",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1471.4,
+     "dias_chuva_50mm": 4,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 42.0,
+     "max_1h_quando": "07/11/2026 16:05",
+     "max_24h_mm": 70.0,
+     "max_24h_quando": "08/11/2026 14:20",
+     "cobertura": 0.997
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 3.6,
+    "2026-08-07": 0.2
+   }
+  },
+  {
+   "cod": 15,
+   "nome": "Saúde",
+   "lat": -22.896060000807537,
+   "lng": -43.18786000026944,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1182.2,
+     "dias_chuva_50mm": 1,
+     "dias_chuva_forte_1h": 5,
+     "max_1h_mm": 51.6,
+     "max_1h_quando": "07/02/2023 18:15",
+     "max_24h_mm": 123.4,
+     "max_24h_quando": "08/02/2023 00:15",
+     "cobertura": 0.997
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 862.6,
+     "dias_chuva_50mm": 1,
+     "dias_chuva_forte_1h": 2,
+     "max_1h_mm": 41.4,
+     "max_1h_quando": "21/01/2024 02:45",
+     "max_24h_mm": 58.4,
+     "max_24h_quando": "21/01/2024 23:30",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 651.8,
+     "dias_chuva_50mm": 1,
+     "dias_chuva_forte_1h": 0,
+     "max_1h_mm": 24.8,
+     "max_1h_quando": "09/01/2025 11:30",
+     "max_24h_mm": 75.4,
+     "max_24h_quando": "05/04/2025 15:05",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1232.6,
+     "dias_chuva_50mm": 4,
+     "dias_chuva_forte_1h": 5,
+     "max_1h_mm": 42.8,
+     "max_1h_quando": "09/02/2026 19:25",
+     "max_24h_mm": 82.6,
+     "max_24h_quando": "09/02/2026 19:55",
+     "cobertura": 0.994
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 7.8,
+    "2026-08-07": 0.4
+   }
+  },
+  {
+   "cod": 16,
+   "nome": "Jardim Botânico",
+   "lat": -22.972780000467058,
+   "lng": -43.223890000715464,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1719.8,
+     "dias_chuva_50mm": 10,
+     "dias_chuva_forte_1h": 8,
+     "max_1h_mm": 67.4,
+     "max_1h_quando": "07/02/2023 20:15",
+     "max_24h_mm": 125.0,
+     "max_24h_quando": "08/04/2023 23:30",
+     "cobertura": 0.998
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1315.6,
+     "dias_chuva_50mm": 7,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 47.2,
+     "max_1h_quando": "21/01/2024 03:15",
+     "max_24h_mm": 88.4,
+     "max_24h_quando": "24/01/2024 01:30",
+     "cobertura": 0.997
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 1066.2,
+     "dias_chuva_50mm": 4,
+     "dias_chuva_forte_1h": 2,
+     "max_1h_mm": 42.6,
+     "max_1h_quando": "05/04/2025 03:40",
+     "max_24h_mm": 94.2,
+     "max_24h_quando": "05/04/2025 14:35",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 2320.4,
+     "dias_chuva_50mm": 12,
+     "dias_chuva_forte_1h": 10,
+     "max_1h_mm": 38.8,
+     "max_1h_quando": "05/11/2026 01:30",
+     "max_24h_mm": 118.8,
+     "max_24h_quando": "03/10/2026 13:35",
+     "cobertura": 0.98
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 10.0,
+    "2026-08-07": 0.2
+   }
+  },
+  {
+   "cod": 17,
+   "nome": "Barra/Itanhangá",
+   "lat": -23.00849000070298,
+   "lng": -43.299650000829544,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1352.4,
+     "dias_chuva_50mm": 5,
+     "dias_chuva_forte_1h": 2,
+     "max_1h_mm": 31.6,
+     "max_1h_quando": "30/01/2023 19:15",
+     "max_24h_mm": 92.2,
+     "max_24h_quando": "06/01/2023 18:15",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1302.6,
+     "dias_chuva_50mm": 5,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 51.8,
+     "max_1h_quando": "21/01/2024 03:15",
+     "max_24h_mm": 75.6,
+     "max_24h_quando": "22/01/2024 01:00",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 963.4,
+     "dias_chuva_50mm": 4,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 39.8,
+     "max_1h_quando": "20/03/2025 00:25",
+     "max_24h_mm": 141.6,
+     "max_24h_quando": "20/03/2025 09:45",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 2117.8,
+     "dias_chuva_50mm": 9,
+     "dias_chuva_forte_1h": 8,
+     "max_1h_mm": 42.6,
+     "max_1h_quando": "23/11/2026 05:15",
+     "max_24h_mm": 151.8,
+     "max_24h_quando": "29/11/2026 14:50",
+     "cobertura": 0.989
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 3.6,
+    "2026-08-07": 0.0
+   }
+  },
+  {
+   "cod": 18,
+   "nome": "Jacarepaguá/Cidade de Deus",
+   "lat": -22.94556000059866,
+   "lng": -43.362780000319304,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1065.0,
+     "dias_chuva_50mm": 2,
+     "dias_chuva_forte_1h": 5,
+     "max_1h_mm": 39.6,
+     "max_1h_quando": "23/01/2023 14:30",
+     "max_24h_mm": 85.4,
+     "max_24h_quando": "08/02/2023 06:15",
+     "cobertura": 0.994
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1074.0,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 5,
+     "max_1h_mm": 49.6,
+     "max_1h_quando": "21/01/2024 03:00",
+     "max_24h_mm": 91.4,
+     "max_24h_quando": "14/01/2024 06:30",
+     "cobertura": 0.99
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 802.8,
+     "dias_chuva_50mm": 2,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 36.6,
+     "max_1h_quando": "19/03/2025 21:35",
+     "max_24h_mm": 94.2,
+     "max_24h_quando": "05/04/2025 05:30",
+     "cobertura": 0.99
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1372.8,
+     "dias_chuva_50mm": 1,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 43.6,
+     "max_1h_quando": "05/11/2026 01:25",
+     "max_24h_mm": 63.8,
+     "max_24h_quando": "27/02/2026 13:55",
+     "cobertura": 0.989
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 2.4,
+    "2026-08-07": 0.2
+   }
+  },
+  {
+   "cod": 19,
+   "nome": "Barra/Rio Centro",
+   "lat": -22.981290000974703,
+   "lng": -43.4050800003857,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1397.0,
+     "dias_chuva_50mm": 5,
+     "dias_chuva_forte_1h": 5,
+     "max_1h_mm": 59.8,
+     "max_1h_quando": "10/02/2023 18:30",
+     "max_24h_mm": 115.8,
+     "max_24h_quando": "06/01/2023 18:45",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1219.6,
+     "dias_chuva_50mm": 6,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 33.2,
+     "max_1h_quando": "21/01/2024 03:00",
+     "max_24h_mm": 71.2,
+     "max_24h_quando": "20/10/2024 16:00",
+     "cobertura": 0.996
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 941.8,
+     "dias_chuva_50mm": 2,
+     "dias_chuva_forte_1h": 1,
+     "max_1h_mm": 58.6,
+     "max_1h_quando": "19/03/2025 21:25",
+     "max_24h_mm": 95.4,
+     "max_24h_quando": "05/04/2025 04:40",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1959.8,
+     "dias_chuva_50mm": 7,
+     "dias_chuva_forte_1h": 10,
+     "max_1h_mm": 66.8,
+     "max_1h_quando": "05/11/2026 01:15",
+     "max_24h_mm": 86.6,
+     "max_24h_quando": "26/11/2026 14:05",
+     "cobertura": 0.992
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 0.4,
+    "2026-08-07": 0.2
+   }
+  },
+  {
+   "cod": 20,
+   "nome": "Guaratiba",
+   "lat": -23.050280000678185,
+   "lng": -43.594720000729886,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1135.8,
+     "dias_chuva_50mm": 2,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 48.4,
+     "max_1h_quando": "11/03/2023 20:15",
+     "max_24h_mm": 65.8,
+     "max_24h_quando": "08/04/2023 21:30",
+     "cobertura": 0.997
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1124.2,
+     "dias_chuva_50mm": 2,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 38.4,
+     "max_1h_quando": "19/01/2024 05:30",
+     "max_24h_mm": 67.2,
+     "max_24h_quando": "13/01/2024 22:15",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 681.6,
+     "dias_chuva_50mm": 0,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 34.0,
+     "max_1h_quando": "09/01/2025 12:30",
+     "max_24h_mm": 56.4,
+     "max_24h_quando": "09/01/2025 14:05",
+     "cobertura": 0.989
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1392.8,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 7,
+     "max_1h_mm": 43.0,
+     "max_1h_quando": "18/11/2026 21:05",
+     "max_24h_mm": 91.2,
+     "max_24h_quando": "27/02/2026 03:35",
+     "cobertura": 0.997
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 1.8,
+    "2026-08-07": 0.2
+   }
+  },
+  {
+   "cod": 21,
+   "nome": "Estrada Grajaú/Jacarepaguá",
+   "lat": -22.925560001160036,
+   "lng": -43.315830000940686,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1035.4,
+     "dias_chuva_50mm": 2,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 37.0,
+     "max_1h_quando": "30/03/2023 20:15",
+     "max_24h_mm": 99.8,
+     "max_24h_quando": "06/01/2023 17:15",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1233.6,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 2,
+     "max_1h_mm": 62.8,
+     "max_1h_quando": "21/01/2024 03:00",
+     "max_24h_mm": 115.6,
+     "max_24h_quando": "14/01/2024 09:30",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 965.4,
+     "dias_chuva_50mm": 4,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 51.0,
+     "max_1h_quando": "17/12/2025 04:15",
+     "max_24h_mm": 120.4,
+     "max_24h_quando": "17/12/2025 23:10",
+     "cobertura": 0.98
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1486.8,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 34.8,
+     "max_1h_quando": "05/11/2026 01:30",
+     "max_24h_mm": 79.2,
+     "max_24h_quando": "20/01/2026 09:55",
+     "cobertura": 0.983
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 2.0,
+    "2026-08-07": 0.0
+   }
+  },
+  {
+   "cod": 22,
+   "nome": "Santa Cruz",
+   "lat": -22.909440000387995,
+   "lng": -43.68444000030234,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1160.6,
+     "dias_chuva_50mm": 0,
+     "dias_chuva_forte_1h": 2,
+     "max_1h_mm": 37.2,
+     "max_1h_quando": "21/02/2023 21:00",
+     "max_24h_mm": 49.0,
+     "max_24h_quando": "29/05/2023 13:15",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1123.2,
+     "dias_chuva_50mm": 4,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 90.2,
+     "max_1h_quando": "03/01/2024 20:00",
+     "max_24h_mm": 127.4,
+     "max_24h_quando": "04/01/2024 07:00",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 906.8,
+     "dias_chuva_50mm": 2,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 50.2,
+     "max_1h_quando": "29/01/2025 17:05",
+     "max_24h_mm": 78.0,
+     "max_24h_quando": "05/04/2025 04:20",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1510.0,
+     "dias_chuva_50mm": 2,
+     "dias_chuva_forte_1h": 6,
+     "max_1h_mm": 50.2,
+     "max_1h_quando": "21/02/2026 19:20",
+     "max_24h_mm": 95.0,
+     "max_24h_quando": "27/02/2026 02:55",
+     "cobertura": 0.997
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 2.6,
+    "2026-08-07": 0.0
+   }
+  },
+  {
+   "cod": 23,
+   "nome": "Grande Méier",
+   "lat": -22.890560001238057,
+   "lng": -43.27806000086918,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1390.4,
+     "dias_chuva_50mm": 6,
+     "dias_chuva_forte_1h": 6,
+     "max_1h_mm": 68.2,
+     "max_1h_quando": "30/03/2023 20:15",
+     "max_24h_mm": 157.6,
+     "max_24h_quando": "08/02/2023 05:15",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1096.6,
+     "dias_chuva_50mm": 6,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 54.6,
+     "max_1h_quando": "31/01/2024 18:45",
+     "max_24h_mm": 84.2,
+     "max_24h_quando": "21/01/2024 23:45",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 867.6,
+     "dias_chuva_50mm": 2,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 41.4,
+     "max_1h_quando": "28/11/2025 21:10",
+     "max_24h_mm": 98.6,
+     "max_24h_quando": "05/04/2025 05:25",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1446.2,
+     "dias_chuva_50mm": 5,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 50.8,
+     "max_1h_quando": "09/02/2026 19:00",
+     "max_24h_mm": 111.4,
+     "max_24h_quando": "09/02/2026 19:45",
+     "cobertura": 0.997
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 8.6,
+    "2026-08-07": 0.8
+   }
+  },
+  {
+   "cod": 24,
+   "nome": "Anchieta",
+   "lat": -22.826940001433083,
+   "lng": -43.40333000007886,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1395.0,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 6,
+     "max_1h_mm": 67.0,
+     "max_1h_quando": "30/03/2023 20:15",
+     "max_24h_mm": 80.8,
+     "max_24h_quando": "08/02/2023 10:00",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1437.8,
+     "dias_chuva_50mm": 7,
+     "dias_chuva_forte_1h": 7,
+     "max_1h_mm": 72.6,
+     "max_1h_quando": "13/01/2024 22:30",
+     "max_24h_mm": 266.4,
+     "max_24h_quando": "14/01/2024 11:00",
+     "cobertura": 0.983
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 903.6,
+     "dias_chuva_50mm": 4,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 39.0,
+     "max_1h_quando": "19/03/2025 20:30",
+     "max_24h_mm": 135.6,
+     "max_24h_quando": "05/04/2025 08:15",
+     "cobertura": 0.997
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1408.2,
+     "dias_chuva_50mm": 5,
+     "dias_chuva_forte_1h": 6,
+     "max_1h_mm": 59.4,
+     "max_1h_quando": "21/02/2026 18:35",
+     "max_24h_mm": 80.6,
+     "max_24h_quando": "26/11/2026 20:25",
+     "cobertura": 0.986
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 4.0,
+    "2026-08-07": 0.4
+   }
+  },
+  {
+   "cod": 25,
+   "nome": "Grota Funda",
+   "lat": -23.014440000691668,
+   "lng": -43.52139000089988,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1594.4,
+     "dias_chuva_50mm": 9,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 42.0,
+     "max_1h_quando": "28/01/2023 18:15",
+     "max_24h_mm": 126.6,
+     "max_24h_quando": "06/01/2023 17:00",
+     "cobertura": 0.985
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1498.6,
+     "dias_chuva_50mm": 7,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 66.8,
+     "max_1h_quando": "05/03/2024 22:15",
+     "max_24h_mm": 98.6,
+     "max_24h_quando": "14/01/2024 11:00",
+     "cobertura": 0.996
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 1075.0,
+     "dias_chuva_50mm": 1,
+     "dias_chuva_forte_1h": 2,
+     "max_1h_mm": 28.0,
+     "max_1h_quando": "09/01/2025 12:50",
+     "max_24h_mm": 92.6,
+     "max_24h_quando": "05/04/2025 05:30",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 2046.2,
+     "dias_chuva_50mm": 6,
+     "dias_chuva_forte_1h": 7,
+     "max_1h_mm": 54.4,
+     "max_1h_quando": "05/11/2026 00:55",
+     "max_24h_mm": 88.6,
+     "max_24h_quando": "27/02/2026 18:50",
+     "cobertura": 0.993
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 5.2,
+    "2026-08-07": 0.2
+   }
+  },
+  {
+   "cod": 26,
+   "nome": "Campo Grande",
+   "lat": -22.90361000027303,
+   "lng": -43.561940000744244,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1061.2,
+     "dias_chuva_50mm": 1,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 38.8,
+     "max_1h_quando": "11/03/2023 19:15",
+     "max_24h_mm": 70.4,
+     "max_24h_quando": "12/03/2023 18:15",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1093.0,
+     "dias_chuva_50mm": 4,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 40.0,
+     "max_1h_quando": "03/01/2024 20:45",
+     "max_24h_mm": 74.0,
+     "max_24h_quando": "04/01/2024 18:45",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 744.0,
+     "dias_chuva_50mm": 2,
+     "dias_chuva_forte_1h": 2,
+     "max_1h_mm": 51.0,
+     "max_1h_quando": "17/12/2025 05:20",
+     "max_24h_mm": 98.2,
+     "max_24h_quando": "05/04/2025 04:35",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1300.8,
+     "dias_chuva_50mm": 4,
+     "dias_chuva_forte_1h": 6,
+     "max_1h_mm": 62.0,
+     "max_1h_quando": "15/01/2026 17:20",
+     "max_24h_mm": 104.6,
+     "max_24h_quando": "27/02/2026 14:05",
+     "cobertura": 0.996
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 1.2,
+    "2026-08-07": 0.0
+   }
+  },
+  {
+   "cod": 27,
+   "nome": "Sepetiba",
+   "lat": -22.9688900007558,
+   "lng": -43.7116700009138,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1181.6,
+     "dias_chuva_50mm": 4,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 43.6,
+     "max_1h_quando": "11/03/2023 20:00",
+     "max_24h_mm": 60.2,
+     "max_24h_quando": "11/03/2023 23:30",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1017.0,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 56.6,
+     "max_1h_quando": "03/01/2024 19:30",
+     "max_24h_mm": 82.6,
+     "max_24h_quando": "04/01/2024 06:45",
+     "cobertura": 0.996
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 770.6,
+     "dias_chuva_50mm": 1,
+     "dias_chuva_forte_1h": 0,
+     "max_1h_mm": 24.8,
+     "max_1h_quando": "21/03/2025 04:50",
+     "max_24h_mm": 88.6,
+     "max_24h_quando": "05/04/2025 03:50",
+     "cobertura": 0.993
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1101.8,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 1,
+     "max_1h_mm": 62.2,
+     "max_1h_quando": "15/01/2026 17:00",
+     "max_24h_mm": 91.2,
+     "max_24h_quando": "23/01/2026 20:30",
+     "cobertura": 0.993
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 3.4,
+    "2026-08-07": 0.0
+   }
+  },
+  {
+   "cod": 28,
+   "nome": "Alto da Boa Vista",
+   "lat": -22.96583000132521,
+   "lng": -43.27833000075986,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 2152.4,
+     "dias_chuva_50mm": 12,
+     "dias_chuva_forte_1h": 7,
+     "max_1h_mm": 38.8,
+     "max_1h_quando": "07/02/2023 19:45",
+     "max_24h_mm": 183.0,
+     "max_24h_quando": "06/01/2023 16:15",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 2158.0,
+     "dias_chuva_50mm": 13,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 62.2,
+     "max_1h_quando": "21/01/2024 03:00",
+     "max_24h_mm": 155.0,
+     "max_24h_quando": "23/03/2024 07:30",
+     "cobertura": 0.995
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 1756.8,
+     "dias_chuva_50mm": 10,
+     "dias_chuva_forte_1h": 6,
+     "max_1h_mm": 48.8,
+     "max_1h_quando": "30/08/2025 12:25",
+     "max_24h_mm": 173.2,
+     "max_24h_quando": "05/04/2025 18:20",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 3125.6,
+     "dias_chuva_50mm": 14,
+     "dias_chuva_forte_1h": 12,
+     "max_1h_mm": 49.8,
+     "max_1h_quando": "05/11/2026 01:25",
+     "max_24h_mm": 246.4,
+     "max_24h_quando": "05/01/2026 06:55",
+     "cobertura": 0.996
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 9.0,
+    "2026-08-07": 0.4
+   }
+  },
+  {
+   "cod": 29,
+   "nome": "Av. Brasil/Mendanha",
+   "lat": -22.856940000274214,
+   "lng": -43.541110000640636,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1337.2,
+     "dias_chuva_50mm": 5,
+     "dias_chuva_forte_1h": 7,
+     "max_1h_mm": 57.2,
+     "max_1h_quando": "10/02/2023 18:45",
+     "max_24h_mm": 73.2,
+     "max_24h_quando": "12/03/2023 00:00",
+     "cobertura": 0.996
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1415.6,
+     "dias_chuva_50mm": 7,
+     "dias_chuva_forte_1h": 10,
+     "max_1h_mm": 41.6,
+     "max_1h_quando": "21/01/2024 02:45",
+     "max_24h_mm": 123.0,
+     "max_24h_quando": "04/01/2024 19:00",
+     "cobertura": 0.99
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 747.0,
+     "dias_chuva_50mm": 0,
+     "dias_chuva_forte_1h": 1,
+     "max_1h_mm": 28.0,
+     "max_1h_quando": "04/04/2025 06:20",
+     "max_24h_mm": 124.6,
+     "max_24h_quando": "05/04/2025 05:10",
+     "cobertura": 0.984
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1407.8,
+     "dias_chuva_50mm": 1,
+     "dias_chuva_forte_1h": 6,
+     "max_1h_mm": 55.2,
+     "max_1h_quando": "23/02/2026 14:40",
+     "max_24h_mm": 67.0,
+     "max_24h_quando": "24/02/2026 00:40",
+     "cobertura": 0.987
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 0.0,
+    "2026-08-07": 0.2
+   }
+  },
+  {
+   "cod": 30,
+   "nome": "Recreio dos Bandeirantes",
+   "lat": -23.010000000805782,
+   "lng": -43.44056000022776,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1270.2,
+     "dias_chuva_50mm": 2,
+     "dias_chuva_forte_1h": 1,
+     "max_1h_mm": 30.8,
+     "max_1h_quando": "22/11/2023 23:00",
+     "max_24h_mm": 103.2,
+     "max_24h_quando": "06/01/2023 19:15",
+     "cobertura": 0.998
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1230.0,
+     "dias_chuva_50mm": 4,
+     "dias_chuva_forte_1h": 5,
+     "max_1h_mm": 42.8,
+     "max_1h_quando": "21/02/2024 23:45",
+     "max_24h_mm": 74.0,
+     "max_24h_quando": "20/10/2024 15:00",
+     "cobertura": 0.991
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 890.2,
+     "dias_chuva_50mm": 1,
+     "dias_chuva_forte_1h": 0,
+     "max_1h_mm": 23.6,
+     "max_1h_quando": "19/03/2025 20:35",
+     "max_24h_mm": 79.6,
+     "max_24h_quando": "05/04/2025 05:15",
+     "cobertura": 0.997
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1713.4,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 44.8,
+     "max_1h_quando": "05/11/2026 01:05",
+     "max_24h_mm": 86.2,
+     "max_24h_quando": "27/02/2026 10:10",
+     "cobertura": 0.993
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 2.6,
+    "2026-08-07": 0.4
+   }
+  },
+  {
+   "cod": 31,
+   "nome": "Laranjeiras",
+   "lat": -22.940560000772184,
+   "lng": -43.18750000034983,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1460.8,
+     "dias_chuva_50mm": 5,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 40.0,
+     "max_1h_quando": "07/02/2023 20:30",
+     "max_24h_mm": 118.8,
+     "max_24h_quando": "08/02/2023 15:30",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1155.6,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 2,
+     "max_1h_mm": 58.0,
+     "max_1h_quando": "21/01/2024 03:00",
+     "max_24h_mm": 78.4,
+     "max_24h_quando": "22/01/2024 01:45",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 870.0,
+     "dias_chuva_50mm": 1,
+     "dias_chuva_forte_1h": 1,
+     "max_1h_mm": 35.6,
+     "max_1h_quando": "12/03/2025 19:50",
+     "max_24h_mm": 88.6,
+     "max_24h_quando": "05/04/2025 05:40",
+     "cobertura": 0.997
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1813.2,
+     "dias_chuva_50mm": 4,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 27.2,
+     "max_1h_quando": "07/11/2026 16:30",
+     "max_24h_mm": 85.6,
+     "max_24h_quando": "03/10/2026 13:45",
+     "cobertura": 0.991
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 4.8,
+    "2026-08-07": 0.0
+   }
+  },
+  {
+   "cod": 32,
+   "nome": "São Cristóvão",
+   "lat": -22.89667000110879,
+   "lng": -43.22167000065442,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1230.6,
+     "dias_chuva_50mm": 1,
+     "dias_chuva_forte_1h": 7,
+     "max_1h_mm": 69.8,
+     "max_1h_quando": "07/02/2023 18:15",
+     "max_24h_mm": 135.0,
+     "max_24h_quando": "08/02/2023 00:15",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 907.6,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 2,
+     "max_1h_mm": 38.8,
+     "max_1h_quando": "21/01/2024 03:00",
+     "max_24h_mm": 65.6,
+     "max_24h_quando": "15/02/2024 21:15",
+     "cobertura": 1.0
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 666.6,
+     "dias_chuva_50mm": 1,
+     "dias_chuva_forte_1h": 1,
+     "max_1h_mm": 33.6,
+     "max_1h_quando": "28/11/2025 21:10",
+     "max_24h_mm": 86.2,
+     "max_24h_quando": "05/04/2025 15:00",
+     "cobertura": 0.999
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1125.6,
+     "dias_chuva_50mm": 2,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 40.2,
+     "max_1h_quando": "02/04/2026 18:20",
+     "max_24h_mm": 76.6,
+     "max_24h_quando": "09/02/2026 19:55",
+     "cobertura": 0.996
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 5.2,
+    "2026-08-07": 0.0
+   }
+  },
+  {
+   "cod": 33,
+   "nome": "Tijuca/Muda",
+   "lat": -22.932780000302625,
+   "lng": -43.24332999983167,
+   "anos": [
+    {
+     "ano": 2023,
+     "ate": "2023-12-31",
+     "total_mm": 1555.8,
+     "dias_chuva_50mm": 4,
+     "dias_chuva_forte_1h": 7,
+     "max_1h_mm": 79.2,
+     "max_1h_quando": "30/03/2023 20:30",
+     "max_24h_mm": 104.0,
+     "max_24h_quando": "09/04/2023 02:45",
+     "cobertura": 0.987
+    },
+    {
+     "ano": 2024,
+     "ate": "2024-12-31",
+     "total_mm": 1250.0,
+     "dias_chuva_50mm": 5,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 44.0,
+     "max_1h_quando": "21/01/2024 02:45",
+     "max_24h_mm": 118.2,
+     "max_24h_quando": "23/03/2024 08:00",
+     "cobertura": 0.998
+    },
+    {
+     "ano": 2025,
+     "ate": "2025-12-31",
+     "total_mm": 1185.6,
+     "dias_chuva_50mm": 3,
+     "dias_chuva_forte_1h": 3,
+     "max_1h_mm": 36.8,
+     "max_1h_quando": "31/12/2025 01:25",
+     "max_24h_mm": 210.0,
+     "max_24h_quando": "05/04/2025 18:00",
+     "cobertura": 0.997
+    },
+    {
+     "ano": 2026,
+     "ate": "2026-12-02",
+     "total_mm": 1720.0,
+     "dias_chuva_50mm": 5,
+     "dias_chuva_forte_1h": 4,
+     "max_1h_mm": 46.6,
+     "max_1h_quando": "21/02/2026 18:50",
+     "max_24h_mm": 120.0,
+     "max_24h_quando": "06/02/2026 12:10",
+     "cobertura": 0.996
+    }
+   ],
+   "eventos": {
+    "2025-09-26": 6.6,
+    "2026-08-07": 0.0
+   }
+  }
+ ]
+}

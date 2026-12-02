@@ -1,0 +1,9 @@
+# Arquivos brutos baixados das fontes oficiais (grandes): são recriados pelos scripts
+dados/brutos/
+# Manual de uso interno (não publicado)
+MANUAL_INTERNO.md
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env

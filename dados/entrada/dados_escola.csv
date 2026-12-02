@@ -1,0 +1,27 @@
+id,campo,valor,status,fonte,observacao
+ceja,matriculas,290,aberta,escol.as (Censo Escolar),
+bahia,matriculas,563,aberta,escol.as (Censo Escolar),
+ciepjk,matriculas,1193,aberta,escol.as (Censo Escolar),
+ceja,noturno,1,aberta,escol.as (Censo Escolar),
+bahia,noturno,1,aberta,escol.as (Censo Escolar),
+ciepjk,noturno,1,aberta,escol.as (Censo Escolar),
+clovis,noturno,1,aberta,escol.as (Censo Escolar),
+cerqueira,noturno,0,aberta,escol.as (Censo Escolar),Só diurno
+ciepjk,quadra_coberta,1,aberta,escol.as (Censo Escolar),
+clovis,quadra_coberta,1,aberta,escol.as (Censo Escolar),
+cerqueira,quadra_coberta,1,aberta,escol.as (Censo Escolar),
+bahia,quadra_coberta,0,aberta,escol.as (Censo Escolar),Quadra descoberta
+ceja,quadra_coberta,0,conferir,escol.as (Censo Escolar),Não aparece na listagem; lançado como 0
+bahia,area_verde,1,aberta,escol.as (Censo Escolar),
+ciepjk,area_verde,1,aberta,escol.as (Censo Escolar),
+clovis,area_verde,1,aberta,escol.as (Censo Escolar),
+ceja,area_verde,0,conferir,escol.as (Censo Escolar),Não aparece na listagem; lançado como 0
+cerqueira,area_verde,0,conferir,escol.as (Censo Escolar),Não aparece na listagem; lançado como 0
+bartolomeu,matriculas,805,aberta,escol.as (Censo Escolar 2025) – https://escol.as/33167478,Ano de referência inferido (seções 'Censo Escolar/2025')
+bartolomeu,noturno,0,aberta,escol.as (Censo Escolar 2025) – https://escol.as/33167478,Só turno da manhã listado (Diurno)
+bartolomeu,quadra_coberta,1,aberta,escol.as (Censo Escolar 2025) – https://escol.as/33167478,
+bartolomeu,area_verde,0,conferir,escol.as (Censo Escolar 2025) – https://escol.as/33167478,Não aparece na listagem; lançado como 0
+ciep326,matriculas,1127,aberta,escol.as (Censo Escolar 2025) – https://escol.as/33097038,Ano de referência inferido (seções 'Censo Escolar/2025')
+ciep326,noturno,1,aberta,escol.as (Censo Escolar 2025) – https://escol.as/33097038,Manhã e noite; ensino médio regular e EJA
+ciep326,quadra_coberta,1,aberta,escol.as (Censo Escolar 2025) – https://escol.as/33097038,
+ciep326,area_verde,1,aberta,escol.as (Censo Escolar 2025) – https://escol.as/33097038,

@@ -1,0 +1,13 @@
+[
+ {"id": "adapta_inundacao", "escala": "município do Rio de Janeiro inteiro (mesmo valor para as 6 escolas)",
+  "nome": "Índice de risco para inundações, enxurradas e alagamentos",
+  "valor": 0.67, "classe": "Alto", "faixa_classe": "0,60 a 0,79", "cenario": "Presente",
+  "fonte": "AdaptaBrasil MCTI – Risco Climático, Desastres geo-hidrológicos (consultado em 02/12/2026 pela interface do sistema)",
+  "link": "https://sistema.adaptabrasil.mcti.gov.br/",
+  "nota": "Principais fatores listados pela plataforma para o Rio: densidade da população em áreas urbanizadas (20,8% de influência) e proporção de domicílios em áreas de risco (20,8%)."},
+ {"id": "adapta_deslizamento", "escala": "município do Rio de Janeiro inteiro",
+  "nome": "Índice de risco para deslizamento de terra",
+  "valor": null, "classe": "a levantar", "cenario": "",
+  "fonte": "AdaptaBrasil MCTI – a consultar na interface do sistema",
+  "link": "https://sistema.adaptabrasil.mcti.gov.br/", "nota": ""}
+]

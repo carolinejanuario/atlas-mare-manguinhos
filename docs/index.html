@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas de vulnerabilidade climática e socioambiental · Escolas de Maré e Manguinhos</title>
+<meta name="description" content="Atlas interativo da vulnerabilidade climática e socioambiental de 7 escolas e pontos parceiros em Maré e Manguinhos (Rio de Janeiro).">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="css/atlas.css?v=3">
+</head>
+<body>
+<header class="topo">
+  <div class="marca">
+    <span class="kicker">Atlas · Maré e Manguinhos · Rio de Janeiro</span>
+    <h1>Vulnerabilidade climática e socioambiental das escolas</h1>
+    <span class="autoria" id="autoria"></span>
+  </div>
+  <div class="controles">
+    <label>Fundo do mapa
+      <select id="selCamada">
+        <option value="lst_dif">Temperatura de superfície no verão (dif. da mediana da cidade)</option>
+        <option value="renda_med">Renda mediana do responsável</option>
+        <option value="pct_pp">% pessoas pretas e pardas</option>
+        <option value="pct_60">% pessoas com 60 anos ou mais</option>
+        <option value="pct_04">% crianças de 0 a 4 anos</option>
+        <option value="pct_arv" selected>% moradores em quadras com árvores</option>
+        <optgroup label="Gênero (Censo 2022)">
+          <option value="pct_resp_mulh">% domicílios chefiados por mulheres</option>
+          <option value="pct_maes_solo">% domicílios de mulher sem cônjuge, com filhos</option>
+          <option value="pct_mulh_pp">% mulheres pretas e pardas</option>
+          <option value="pct_mulh">% mulheres na população</option>
+        </optgroup>
+      </select>
+    </label>
+    <label>Raio (Censo e calor)
+      <select id="selRaioCenso"><option>250</option><option>300</option><option selected>500</option><option>1000</option></select>
+    </label>
+    <label>Raio (tiroteios)
+      <select id="selRaioTiro"><option selected>250</option><option>300</option><option>500</option><option>1000</option></select>
+    </label>
+    <div class="seg" id="segFundo" role="group" aria-label="Mapa de fundo">
+      <button data-v="escuro" class="on">Escuro</button><button data-v="claro">Claro</button><button data-v="nenhum">Sem fundo</button>
+    </div>
+    <label class="chk"><input type="checkbox" id="chk3d"> 3D</label>
+  </div>
+</header>
+
+<main class="corpo">
+  <section class="mapa-wrap">
+    <div id="mapa" aria-label="Mapa"></div>
+    <div class="carregando" id="carregando">Carregando o mapa e os 3.120 setores censitários…</div>
+    <div class="legenda" id="legenda"></div>
+    <div class="aviso-edicao" id="avisoEdicao" hidden></div>
+  </section>
+
+  <aside class="painel">
+    <nav class="abas" role="tablist">
+      <button data-aba="exposicao" class="on">Exposição</button>
+      <button data-aba="justica">Justiça climática</button>
+      <button data-aba="ficha">Ficha</button>
+      <button data-aba="indice">Índice</button>
+      <button data-aba="ocorrencias">Tiroteios</button>
+      <button data-aba="contexto">Contexto</button>
+      <button data-aba="pontos">Pontos</button>
+      <button data-aba="metodo">Método</button>
+    </nav>
+    <div class="conteudo">
+      <section id="aba-exposicao" class="aba on"></section>
+      <section id="aba-justica" class="aba"></section>
+      <section id="aba-ficha" class="aba"></section>
+      <section id="aba-indice" class="aba"></section>
+      <section id="aba-pontos" class="aba"></section>
+      <section id="aba-ocorrencias" class="aba"></section>
+      <section id="aba-contexto" class="aba"></section>
+      <section id="aba-metodo" class="aba"></section>
+    </div>
+  </aside>
+</main>
+
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="data/setores.js?v=3"></script>
+<script src="data/atlas.js?v=3"></script>
+<script src="js/config.js?v=3"></script>
+<script src="js/calc.js?v=3"></script>
+<script src="js/metodo.js?v=3"></script>
+<script src="js/app.js?v=3"></script>
+</body>
+</html>
